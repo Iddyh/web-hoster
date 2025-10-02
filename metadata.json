@@ -1,0 +1,5 @@
+{
+  "name": "Static Site Publisher",
+  "description": "A free and easy-to-use service to instantly host your static website. Simply upload a folder containing your HTML, CSS, and JavaScript files, click publish, and get a shareable link to your live site.",
+  "requestFramePermissions": []
+}
